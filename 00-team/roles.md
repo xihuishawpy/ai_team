@@ -11,7 +11,7 @@ last_reviewed: 2026-07-13
 
 - 团队负责人默认兼任知识库 Maintainer，直到明确委派。
 - 每个项目必须有一个项目 Owner；未明确时由团队负责人承担，且应在下一次项目同步中完成指派。
-- 每项任务在进入开发前必须有直接负责人和评审者，记录在任务系统中。
+- 每项任务在进入开发前必须有直接 Owner；有代码或正式文档变更时必须有非作者 Reviewer，记录在任务系统或 PR 中。
 - 每次发布前明确当次发布负责人；生产服务必须有当前值班工程师或可联系的服务 Owner。
 
 具体姓名和联系方式记录在项目画像、任务系统或值班表中，不复制到本文件，避免多处维护。
@@ -70,7 +70,7 @@ last_reviewed: 2026-07-13
 ### 知识库 Maintainer
 
 - 维护目录、模板、存放边界和知识成熟度规则。
-- 每月处理 `contributions/pending/` 与 `contributions/conflicts/`。
+- 在 `contributions/pending/`、`contributions/conflicts/`、事故或过期高风险规则出现时组织处理。
 - 组织相关领域 Owner 评审 `proven` 提升、冲突裁决和归档。
 - 不作为所有知识的事实 Owner；内容正确性仍由对应领域 Owner 负责。
 
