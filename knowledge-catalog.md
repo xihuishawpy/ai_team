@@ -18,7 +18,7 @@
 | 选择模型、设计评测或控制成本 | [AI 工程目录](20-ai-engineering/catalog.md) | [评测标准](20-ai-engineering/evaluation-standard.md)、[模型选择](20-ai-engineering/model-selection.md)、[成本与可观测性](20-ai-engineering/cost-and-observability.md) |
 | 查跨项目技术方案或已知陷阱 | [技术知识目录](30-tech-wiki/catalog.md) | 对应主题条目及其证据 |
 | 理解业务术语、模型、规则或流程 | [业务知识目录](40-biz-wiki/catalog.md) | [业务术语表](40-biz-wiki/glossary.md)、对应领域目录 |
-| 规划、开发、评审或完成一次交付 | [交付生命周期](50-delivery/delivery-lifecycle.md) | [准备就绪](50-delivery/definition-of-ready.md)、[完成定义](50-delivery/definition-of-done.md) |
+| 规划、开发、评审或完成一次交付 | [交付生命周期](50-delivery/delivery-lifecycle.md) | [准备就绪](50-delivery/definition-of-ready.md)、[完成定义](50-delivery/definition-of-done.md)；高风险时读取对应触发门禁 |
 | 做重大技术决策 | [架构评审](50-delivery/architecture-review.md) | 项目架构概览、历史 ADR、技术知识目录 |
 | 响应事故或组织复盘 | [事故与复盘](50-delivery/incident-and-postmortem.md) | 项目 Runbook、相关知识条目 |
 | 新增、提升、冲突或归档知识 | [贡献指南](CONTRIBUTING.md) | [知识模板](templates/knowledge.md)、待处理区与冲突区 |
